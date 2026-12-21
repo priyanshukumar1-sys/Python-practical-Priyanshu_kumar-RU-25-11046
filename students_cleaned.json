@@ -1,0 +1,93 @@
+{
+    "overall": {
+        "count": 12,
+        "mean": 75.0,
+        "min": 48.0,
+        "max": 95.0
+    },
+    "by_branch": {
+        "CSE": {
+            "count": 5,
+            "mean": 74.0,
+            "min": 48.0,
+            "max": 91.0
+        },
+        "ECE": {
+            "count": 3,
+            "mean": 73.0,
+            "min": 67.0,
+            "max": 79.0
+        },
+        "IT": {
+            "count": 4,
+            "mean": 77.75,
+            "min": 54.0,
+            "max": 95.0
+        }
+    },
+    "filtered_records": [
+        {
+            "ID": 1,
+            "Name": "Aarav",
+            "Branch": "CSE",
+            "Score": 88.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 2,
+            "Name": "Meera",
+            "Branch": "IT",
+            "Score": 76.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 3,
+            "Name": "Kabir",
+            "Branch": "CSE",
+            "Score": 91.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 4,
+            "Name": "Anaya",
+            "Branch": "ECE",
+            "Score": 67.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 6,
+            "Name": "Isha",
+            "Branch": "CSE",
+            "Score": 82.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 7,
+            "Name": "Dev",
+            "Branch": "ECE",
+            "Score": 73.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 8,
+            "Name": "Sara",
+            "Branch": "IT",
+            "Score": 95.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 10,
+            "Name": "Diya",
+            "Branch": "ECE",
+            "Score": 79.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 11,
+            "Name": "Neil",
+            "Branch": "IT",
+            "Score": 86.0,
+            "Status": "Active"
+        }
+    ]
+}
